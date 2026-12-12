@@ -8,6 +8,13 @@ summary: What changed recently, and which pages it touched. Reviewed every quart
 
 | Date | Guideline | What changed | Pages |
 |---|---|---|---|
+| Sep 2026 | **IDSA/ESCMID S. aureus bacteremia (Part 1)** | "Complicated vs uncomplicated" replaced by risk stratification; FUBC at 48 h; TTE for all adults; TEE triggers; 14 days from clearance if no deep focus | S. aureus bacteremia |
+| Jun 2026 | **SNAP trial (NEJM, Lancet)** | Cefazolin non-inferior to flucloxacillin for MSSA bacteremia with less AKI; penicillin for penicillin-susceptible S. aureus | S. aureus bacteremia |
+| Jul 2025 | **Endocrine Society primary aldosteronism** | Suggests screening **all** adults with hypertension (aldosterone + renin); MRA first-line medical therapy | Hypokalemia & Mg |
+| 2024 | **ACG alcohol-associated liver disease** | MELD >20 = severe AH; prednisolone for MELD 21–51; Lille stopping rule; early LT for selected patients | Alcohol-associated hepatitis |
+| 2023 | **ACG acute liver failure** | NAC for APAP and early non-APAP ALF; norepinephrine first; early CRRT for ammonia; early transplant referral | Acute liver failure |
+| 2023 | **ACG lower GI bleeding** | CTA first if hemodynamically significant; non-urgent colonoscopy; Hb 7; Oakland ≤8 discharge | Lower GI bleed |
+| 2023 | **Endocrine Society hypercalcemia of malignancy** | Denosumab or IV bisphosphonate for all; denosumab suggested over BP; calcitonin + antiresorptive if Ca >14 | Hypercalcemia |
 | Sep 2026 | **CMS TAVR coverage (NCD)** | Symptomatic severe AS covered without CED; asymptomatic AS only in approved studies | Aortic stenosis |
 | Aug 2025 | **ESC/EACTS valvular heart disease** | TAVI for age ≥70 (tricuspid valve, suitable anatomy); earlier AVR in selected asymptomatic severe AS | Aortic stenosis |
 | Aug 2025 | **AHA/ACC high blood pressure** | "Urgency" → **severe hypertension**; no IV drugs for the number in inpatients without organ damage; staged lowering | Hypertensive emergency, Aortic dissection |
@@ -29,4 +36,4 @@ Every **January, April, July, October**: check ACC/AHA, ESC, IDSA, ATS, ADA, AAS
 
 ## 🛠️ Coming next
 
-*S. aureus* bacteremia · Myocarditis · Mitral regurgitation · HCM · Cardiac amyloid · C. difficile · Hypercalcemia · Hypokalemia/Mg/Phos · Lower GI bleed · Thyroid storm · TTP/HUS · Tumor lysis · Falls · Night calls: hypoxia, AMS, low urine output.
+Brain abscess · ILD flare · Transient global amnesia · Discharge planning · Night calls: new hypoxia, altered mental status, low urine output, patient fell.

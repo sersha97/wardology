@@ -27,7 +27,7 @@
     - {name: Respiratory failure, emoji: "🆘"}
     - {name: Nodules & sleep, emoji: "😴"}
     - {name: Interstitial lung disease, emoji: "🕸️"}
-  planned: [Hemoptysis, ILD flare]
+  planned: [ILD flare]
 
 - id: id
   name: Infectious Disease
@@ -42,7 +42,7 @@
     - {name: Prevention & vaccines, emoji: "💉"}
     - {name: HIV & STIs, emoji: "🎗️"}
     - {name: "TB, ticks & travel", emoji: "✈️"}
-  planned: [S. aureus bacteremia & endocarditis, Brain abscess]
+  planned: [Brain abscess]
 
 - id: renal
   name: Renal, Lytes & Acid–Base
@@ -54,7 +54,7 @@
     - {name: Electrolytes, emoji: "⚖️"}
     - {name: Acid–base, emoji: "🧪"}
     - {name: Urology, emoji: "🚹"}
-  planned: [Hypercalcemia, Hypokalemia / Mg, Rhabdomyolysis]
+  planned: []
 
 - id: gi
   name: GI & Liver
@@ -67,7 +67,7 @@
     - {name: Pancreas, emoji: "🔥"}
     - {name: Esophagus & stomach, emoji: "🫗"}
     - {name: Bowel, emoji: "🌀"}
-  planned: [Lower GI bleed, Acute liver failure, Alcohol-associated hepatitis]
+  planned: []
 
 - id: endo
   name: Endocrine
@@ -79,7 +79,7 @@
     - {name: Adrenal & thyroid, emoji: "🦋"}
     - {name: Bone & calcium, emoji: "🦴"}
     - {name: Pituitary & gonads, emoji: "🎯"}
-  planned: [Thyroid storm / myxedema coma]
+  planned: []
 
 - id: neuro
   name: Neurology
@@ -110,7 +110,7 @@
     - {name: Cancer screening, emoji: "🔬"}
     - {name: Blood cancers, emoji: "🧬"}
     - {name: Solid tumors, emoji: "🧫"}
-  planned: [Tumor lysis syndrome, Hypercalcemia of malignancy]
+  planned: []
 
 - id: geri
   name: Geriatrics & Peri-op

@@ -1137,3 +1137,115 @@ def _():
 <div class="specitem st"><b>Chronic</b><span>&gt;3 weeks</span><span>CT: <b>dark</b> (hypodense) ± layers of new blood</span><span>Old, atrophic, on antithrombotics</span></div>
 </div>
 <p class="figcap">Subdural blood is a <b>crescent</b> that crosses suture lines (tears of bridging veins). Epidural is a <b>lens</b> that stops at sutures (middle meningeal artery) — the "talk and die" lucid interval.</p>"""
+
+
+# ---------- Dec 2026 batch: Ca, K/Mg, rhabdo, TLS, SAB, LGIB, AH, ALF, thyroid, hemoptysis ----------
+
+@fig("ca-ladder")
+def _():
+    return """<ol class="timeline">
+<li><b>Hour 0</b> 💧 <strong>IV saline</strong> 200–300 mL/h (if heart and kidneys allow) — starts working now, lowers Ca only ~1–2 mg/dL</li>
+<li><b>Hour 0</b> 🐟 <strong>Calcitonin</strong> 4 IU/kg IM/SC q12h if Ca ≥14 or symptomatic — works in <strong>4–6 h</strong>, wears off in <strong>48 h</strong></li>
+<li><b>Day 0</b> 🦴 <strong>Zoledronic acid 4 mg IV</strong> or <strong>denosumab 120 mg SC</strong> — needs <strong>2–4 days</strong>, lasts weeks</li>
+<li><b>If D-mediated</b> 💊 <strong>Glucocorticoids</strong> (lymphoma, granulomas, vitamin D toxicity) — 2–5 days</li>
+<li><b>Rescue</b> 🩻 <strong>Dialysis</strong> (low-Ca bath) for Ca &gt;18, coma, or kidneys that can't take saline</li>
+</ol>
+<p class="figcap"><b>Fast + slow together:</b> saline and calcitonin buy time for the antiresorptive to start. Treat the <b>tumor</b> to stop it coming back.</p>"""
+
+
+@fig("k-mg")
+def _():
+    return """<div class="hexgrid as4">
+<div class="hx">🚪<b>Shift into cells</b><small>insulin, β-agonists (albuterol), alkalosis, refeeding, B12 therapy, hypothermia — total body K may be normal</small></div>
+<div class="hx">💩<b>Gut loss</b><small>diarrhea, laxatives, fistula, villous adenoma — <b>urine K low</b> (&lt;20 mEq/day; K/Cr &lt;13 mEq/g)</small></div>
+<div class="hx">🚽<b>Kidney loss</b><small>diuretics, vomiting (via aldosterone), <b>low Mg</b>, RTA, hyperaldosteronism, amphotericin — <b>urine K high</b></small></div>
+<div class="hx">🔓<b>The leak: low Mg</b><small>Mg normally blocks ROMK K channels. No Mg → the channel stays open → K pours out. <b>Fix Mg or K won't stick.</b></small></div>
+</div>
+<p class="figcap">Ask three questions: <b>Is it a shift?</b> Is the urine wasting K? Is the blood pressure high (aldosterone) or normal?</p>"""
+
+
+@fig("rhabdo-chain")
+def _():
+    return """<ol class="timeline">
+<li><b>Injury</b> 💪 Muscle cell membrane breaks (crush, seizure, statin, heat, drugs, long lie on the floor)</li>
+<li><b>Spill</b> 🩸 K, phosphate, urate, CK and <strong>myoglobin</strong> leak into blood; Ca moves <strong>into</strong> dead muscle → low Ca</li>
+<li><b>Kidney</b> 🫘 Myoglobin + low volume + acid urine → <strong>casts</strong> block tubules, heme iron injures cells, vessels constrict</li>
+<li><b>Result</b> ⚠️ AKI (1/3 of severe cases), <strong>hyperkalemia</strong>, compartment syndrome, DIC</li>
+</ol>
+<p class="figcap">Fluids dilute myoglobin and flush the tubes before casts form. The first 6 hours matter most.</p>"""
+
+
+@fig("tls-four")
+def _():
+    return """<div class="pillars">
+<div class="pil"><span>🪨</span><b>Uric acid ↑</b><small>≥8 mg/dL<br>crystals block tubules</small></div>
+<div class="pil"><span>⚡</span><b>Potassium ↑</b><small>≥6 mEq/L<br>arrhythmia, death</small></div>
+<div class="pil"><span>🧱</span><b>Phosphate ↑</b><small>≥4.5 mg/dL<br>Ca-phos crystals</small></div>
+<div class="pil"><span>🫨</span><b>Calcium ↓</b><small>≤7 mg/dL<br>tetany, seizure, QT↑</small></div>
+</div>
+<div class="roof">🧪 Lab TLS = ≥2 of these (or 25% change) from 3 days before to 7 days after chemo. <b>Clinical</b> TLS = lab TLS + AKI, arrhythmia/sudden death, or seizure.</div>"""
+
+
+@fig("sab-bundle")
+def _():
+    return """<div class="hexgrid as4">
+<div class="hx">👩‍⚕️<b>ID consult</b><small>cuts mortality in nearly every study. Every S. aureus in blood — no exceptions, no "contaminant"</small></div>
+<div class="hx">🧫<b>Repeat cultures</b><small>≥2 sets at <b>48 h</b>, then every 24–48 h until negative. Day 1 of therapy = first negative culture</small></div>
+<div class="hx">🫀<b>Echo</b><small><b>TTE for all adults</b>. Add <b>TEE</b> if device, bad valve, cultures still + at 48 h, emboli, or &gt;1 focus</small></div>
+<div class="hx">✂️<b>Source control</b><small>pull the line, drain the abscess, look at spine and joints. Think PET/CT if no focus and increased risk</small></div>
+</div>
+<p class="figcap">The four moves of the <b>S. aureus bundle</b>. Then pick the drug: <b>cefazolin</b> (or anti-staph penicillin) for MSSA, <b>vancomycin or daptomycin</b> for MRSA.</p>"""
+
+
+@fig("lgib-path")
+def _():
+    return """<div class="spec">
+<div class="specitem ua"><b>Stable, small bleed</b><span>Oakland score ≤8</span><span>Discharge → outpatient colonoscopy</span></div>
+<div class="specitem nst"><b>Stable, admitted</b><span>Transfuse to Hb ≥7</span><span>Prep → colonoscopy <b>next 24–48 h</b> (non-urgent)</span></div>
+<div class="specitem st"><b>Unstable / brisk</b><span>Resuscitate · think UGIB → EGD</span><span><b>CTA first</b> → IR embolization</span></div>
+</div>
+<p class="figcap">Most lower GI bleeds (diverticula, ~80% stop alone) are slow and kind. The brisk one that drops the pressure may be an <b>upper</b> bleed in disguise (~10–15%).</p>"""
+
+
+@fig("ah-clock")
+def _():
+    return """<ol class="timeline">
+<li><b>Day 0</b> 🧮 Jaundice &lt;8 weeks + heavy drinking + AST/ALT &lt;400, AST:ALT &gt;1.5 → calculate <strong>MELD</strong> (and Maddrey DF)</li>
+<li><b>Day 0–1</b> 🔍 Screen for <strong>infection</strong> (cultures, CXR, paracentesis), GI bleed, AKI. Start nutrition and AUD care</li>
+<li><b>Day 1</b> 💊 <strong>MELD 21–51</strong> and no contraindication → <strong>prednisolone 40 mg/day</strong></li>
+<li><b>Day 4 or 7</b> 📉 <strong>Lille score</strong>: &lt;0.45 = responder → finish 28 days. ≥0.45 = non-responder → <strong>stop</strong> steroids, talk transplant/palliative</li>
+</ol>
+<p class="figcap">Steroids help survival at <b>1 month</b>, not at 6–12 months. Long-term survival is about <b>abstinence</b>.</p>"""
+
+
+@fig("alf-triad")
+def _():
+    return """<div class="pillars p3">
+<div class="pil"><span>🩸</span><b>INR ≥1.5</b><small>new coagulopathy from a failing liver</small></div>
+<div class="pil"><span>😵‍💫</span><b>Encephalopathy</b><small>any grade — even subtle confusion counts</small></div>
+<div class="pil"><span>📅</span><b>No cirrhosis, &lt;26 weeks</b><small>a previously healthy liver that failed fast</small></div>
+</div>
+<div class="roof">🚁 All three = <b>acute liver failure</b> → ICU + call the <b>transplant center today</b>. Give <b>NAC</b> to almost everyone.</div>"""
+
+
+@fig("storm-order")
+def _():
+    return """<ol class="timeline">
+<li><b>Step 1</b> 🫀 <strong>β-blocker</strong> — propranolol (calms heart and tremor; blocks T4→T3 at high dose)</li>
+<li><b>Step 2</b> 🏭 <strong>Thionamide</strong> — PTU or methimazole: <strong>close the factory</strong> (stop new hormone)</li>
+<li><b>Step 3 (≥1 h later)</b> 🔒 <strong>Iodine</strong> — SSKI or Lugol: <strong>lock the warehouse</strong> (stop release)</li>
+<li><b>Step 4</b> 🛡️ <strong>Hydrocortisone</strong> — blocks T4→T3 and covers relative adrenal failure</li>
+<li><b>Always</b> 🔍 Treat the <strong>trigger</strong> (infection, surgery, iodine contrast, stopped meds), cool with acetaminophen</li>
+</ol>
+<p class="figcap">Iodine <b>before</b> the thionamide gives the gland new raw material — more hormone. Block the factory first, then lock the doors.</p>"""
+
+
+@fig("hemoptysis-side")
+def _():
+    return """<div class="hexgrid as4">
+<div class="hx">🛌<b>Bleeding side down</b><small>lateral decubitus with the <b>bad lung down</b> — gravity keeps blood out of the good lung</small></div>
+<div class="hx">🫁<b>Protect the good lung</b><small>intubate with a <b>big tube (≥8.0)</b> for bronchoscopy; can advance into the good main bronchus</small></div>
+<div class="hx">📸<b>Find it</b><small><b>CT angiography</b> chest if stable — shows the source and the bronchial arteries for IR</small></div>
+<div class="hx">🎯<b>Stop it</b><small><b>bronchial artery embolization</b> (first-line definitive) · bronchoscopic tools · surgery if all fail</small></div>
+</div>
+<p class="figcap">People die from <b>drowning</b>, not from blood loss: ~150 mL of blood fills the airways' dead space. Airway first, then find and plug the leak.</p>"""
