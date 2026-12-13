@@ -1249,3 +1249,39 @@ def _():
 <div class="hx">🎯<b>Stop it</b><small><b>bronchial artery embolization</b> (first-line definitive) · bronchoscopic tools · surgery if all fail</small></div>
 </div>
 <p class="figcap">People die from <b>drowning</b>, not from blood loss: ~150 mL of blood fills the airways' dead space. Airway first, then find and plug the leak.</p>"""
+
+
+# ---------- Night calls batch (Dec 2026) ----------
+
+@fig("o2-ladder")
+def _():
+    return """<ol class="timeline">
+<li><b>Nasal cannula</b> 1–6 L/min → FiO₂ ~24–44%. Comfortable; fine for most</li>
+<li><b>Venturi mask</b> 24–60% <strong>fixed</strong> FiO₂ — good for COPD (target 88–92%)</li>
+<li><b>Non-rebreather</b> 15 L/min → FiO₂ ~60–80%. A <strong>bridge</strong>, not a plan</li>
+<li><b>High-flow nasal</b> 30–60 L/min, FiO₂ up to 100%. Hypoxemic failure (pneumonia, ARDS) — ROX index to watch</li>
+<li><b>BiPAP</b> COPD with acidosis (pH &lt;7.35, PaCO₂ high), cardiogenic pulmonary edema</li>
+<li><b>Intubation</b> tiring out, confused, can't protect airway, failing HFNC/BiPAP — call ICU <strong>before</strong> this step</li>
+</ol>
+<p class="figcap">Each step up the ladder = re-examine the patient and ask <b>why</b> the O₂ need is rising.</p>"""
+
+
+@fig("ams-buckets")
+def _():
+    return """<div class="hexgrid as4">
+<div class="hx">💊<b>Drugs</b><small>opioids, benzos, anticholinergics, gabapentin, antipsychotics, steroids, missed alcohol → withdrawal</small></div>
+<div class="hx">🧪<b>Metabolic</b><small><b>glucose</b>, Na, Ca, CO₂ (hypercapnia), ammonia, uremia, thyroid, hypoxia</small></div>
+<div class="hx">🦠<b>Infection</b><small>UTI is overcalled — think pneumonia, line, C. diff, meningitis, wounds</small></div>
+<div class="hx">🧠<b>Structural</b><small>stroke, bleed (on anticoagulant? fell?), seizure (non-convulsive), raised ICP</small></div>
+</div>
+<p class="figcap">Check the <b>fingerstick glucose</b> before anything else. Then look for <b>focal deficits</b> — those change the plan in minutes.</p>"""
+
+
+@fig("uop-tree")
+def _():
+    return """<div class="spec">
+<div class="specitem ua"><b>Pre-renal</b><span>dry, bleeding, sepsis, HF, cirrhosis</span><span>→ volume check, bolus if dry, treat the cause</span></div>
+<div class="specitem nst"><b>Post-renal</b><span>blocked Foley, BPH, clots, anticholinergics</span><span>→ <b>bladder scan</b>, flush/replace catheter</span></div>
+<div class="specitem st"><b>Intrinsic</b><span>ATN, contrast, nephrotoxins, AIN</span><span>→ stop toxins, UA, avoid overload, K/acid checks</span></div>
+</div>
+<p class="figcap">Rule out the <b>blocked tube</b> first — it is the fastest fix and the most often missed.</p>"""

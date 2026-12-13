@@ -36,4 +36,4 @@ Every **January, April, July, October**: check ACC/AHA, ESC, IDSA, ATS, ADA, AAS
 
 ## 🛠️ Coming next
 
-Brain abscess · ILD flare · Transient global amnesia · Discharge planning · Night calls: new hypoxia, altered mental status, low urine output, patient fell.
+Brain abscess · ILD flare · Transient global amnesia · Discharge planning · Night calls: bleeding on anticoagulation, leaving AMA.

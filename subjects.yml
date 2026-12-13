@@ -195,4 +195,5 @@
   blurb: The page comes in. What do you ask, see and do first?
   groups:
     - {name: Common pages, emoji: "📟"}
-  planned: [New hypoxia, Altered mental status, Low urine output, Patient fell]
+    - {name: Tough pages, emoji: "🧭"}
+  planned: [Bleeding on anticoagulation, Shortness of breath in HF, Patient wants to leave AMA]
