@@ -11,7 +11,7 @@ sources: 2022 AHA/ACC/HFSA heart failure guideline · 2023 ACC expert consensus 
 
 :::bottom
 - **Thick wall + low voltage + HFpEF in an older man** → think **ATTR amyloid**. First exclude AL (serum free light chains, SPEP/UPEP with immunofixation), then **technetium-PYP scan**.
-- **Young adult, viral prodrome, chest pain, troponin up, clean coronaries** → myocarditis → **cardiac MRI**.
+- **Young adult, viral prodrome, chest pain, troponin up, clean coronaries** → myocarditis → **cardiac MRI**. Full page: [Myocarditis](myocarditis.html).
 - **AV block or VT in someone <60** → think **sarcoid** (cardiac MRI / FDG-PET), Lyme or a laminopathy.
 - **New cardiomyopathy + fast rhythm for weeks** → control the rate; EF often recovers (**tachycardia-mediated**).
 - **Dilated cardiomyopathy without a cause** → screen first-degree relatives (echo + ECG; genetic testing).

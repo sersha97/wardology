@@ -75,7 +75,7 @@ sources: 2015 ESC pericardial guideline · 2025 ESC myocarditis & pericarditis g
 | Stem | Answer |
 |---|---|
 | Post-viral chest pain better leaning forward, diffuse STE | Ibuprofen + colchicine |
-| Same + troponin elevated | Myopericarditis → admit, limit exercise |
+| Same + troponin elevated | Myopericarditis → admit, limit exercise ([Myocarditis](myocarditis.html)) |
 | Hypotension, JVD, pulsus 18 mmHg | Tamponade → pericardiocentesis |
 | Electrical alternans | Large effusion swinging |
 | Kussmaul sign, pericardial knock, calcified pericardium | Constrictive pericarditis |

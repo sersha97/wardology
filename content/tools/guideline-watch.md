@@ -19,6 +19,8 @@ summary: What changed recently, and which pages it touched. Reviewed every quart
 | 2023 | **Endocrine Society hypercalcemia of malignancy** | Denosumab or IV bisphosphonate for all; denosumab suggested over BP; calcitonin + antiresorptive if Ca >14 | Hypercalcemia |
 | Sep 2026 | **CMS TAVR coverage (NCD)** | Symptomatic severe AS covered without CED; asymptomatic AS only in approved studies | Aortic stenosis |
 | Aug 2025 | **ESC/EACTS valvular heart disease** | TAVI for age ≥70 (tricuspid valve, suitable anatomy); earlier AVR in selected asymptomatic severe AS | Aortic stenosis |
+| Aug 2025 | **ESC myocarditis & pericarditis** | MRI first (class 1); biopsy for high-risk patients; return to exercise by remission, not a fixed 3–6 months (ACC 2024 still uses 3–6 months) | Myocarditis |
+| Dec 2024 | **ACC myocarditis pathway** | New stages A–D; MRI within 1–2 weeks; echo at 2–4 weeks; genetic counseling and testing offered to all | Myocarditis |
 | Aug 2025 | **AHA/ACC high blood pressure** | "Urgency" → **severe hypertension**; no IV drugs for the number in inpatients without organ damage; staged lowering | Hypertensive emergency, Aortic dissection |
 | 2023 | **Duke-ISCVID + ESC endocarditis** | PET/CT and cardiac CT as major criteria; surgery as major criterion; oral step-down (POET) | Endocarditis |
 | Jul 2026 | **ACC ECDP — HFpEF** | SGLT2i + **finerenone** backbone; GLP-1 RA / tirzepatide if BMI ≥30; β-blockers only with an indication | HFpEF |
