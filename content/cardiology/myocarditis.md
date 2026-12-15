@@ -48,37 +48,26 @@ The virus is a small kitchen fire. The immune system is the fire department. Usu
 
 ## 🔎 Diagnosis
 
-### Step 1 — every patient
+{{ecg:pericarditis|Myopericarditis pattern: diffuse ST elevation with PR depression. Myocarditis can also look like a regional STEMI, show only T inversion or PVCs, or be normal.}}
 
-- **ECG, hs-troponin, BNP, CRP, CBC with differential (eosinophils!), BMP, LFTs, CXR, TTE.**
-- **Telemetry.** Repeat the ECG: a **growing PR or QRS** is a warning.
-- **Exclude coronary disease** — coronary CT if low risk, invasive angiography if it looks like ACS or the patient is unstable.
-- **Add by story:** HIV, hepatitis C, Lyme, *T. cruzi*, ANA, **CK** (myositis), TSH, urine drug screen.
-- **Do not send a "viral panel" of antibodies.** It does not show what is in the heart (ESC 2025: not recommended, except HIV, hepatitis C and Lyme).
+**Diagnosis = the story + proof of inflamed muscle + no coronary cause.**
 
-| Test | What you may see | Trap |
-|---|---|---|
-| **ECG** | Sinus tachycardia, ST elevation, T inversion, PVCs, AV block, wide QRS, low voltage | Can look **exactly like STEMI**, and can be normal |
-| **Troponin** | High, often flat or slow to fall | Can be **normal**. The peak does not tell you the EF |
-| **Echo** | Global or regional hypokinesis, effusion, thick walls from edema | Can be **normal** |
-| **CRP** | Often high | Not specific |
+| Element | Criterion (ACC 2024, symptomatic disease) |
+|---|---|
+| **1. Story** | **Chest pain**, **HF / shock**, or **arrhythmia / syncope** — often after a viral illness, vaccine or new drug |
+| **2. Proof** (any one) | **MRI** with abnormal **T2 and T1** · **troponin ↑** with supportive findings · **biopsy** |
+| **3. Exclusion** | **No MI**: normal coronaries on CT or angiography, or no infarct pattern on MRI |
 
-:::pearl Small and thick = fresh and dangerous
-In **fulminant** myocarditis the LV is often **normal size with thick, swollen walls** and a very low EF. It had no time to dilate. A big, thin LV means the disease is **older**.
-:::
+**By time (ESC 2025):** acute ≤4 weeks · subacute >4 weeks to 3 months · chronic >3 months. **Fulminant** = sudden onset + needs inotropes or mechanical support.
 
-### Step 2 — cardiac MRI
-
-**Updated Lake Louise criteria = one from each side:**
+### Read the MRI — updated Lake Louise criteria
 
 | T2 — **water** (edema) | T1 — **injury** |
 |---|---|
 | Bright T2 image **or** high T2 mapping | **Non-ischemic LGE**, high native T1 **or** high ECV |
 
-- **Both** → myocarditis confirmed in the right clinical story. **Only one** → possible, less specific.
-- Supportive: effusion or pericardial LGE, wall motion abnormality.
-- **Timing:** best yield in the **first 1–2 weeks**. Later, edema fades and the scan can miss it.
-- **Unstable patient?** Do **not** send them to the scanner. Go to biopsy.
+- **Both** → confirmed in the right story. **Only one** → possible, less specific.
+- Supportive: pericardial effusion or LGE, wall motion abnormality.
 
 <figure class="hbfig">
 <svg viewBox="0 0 360 236" class="diag" style="max-width:460px;display:block;margin:0 auto" role="img" aria-label="Short-axis heart rings. In infarction the scar starts at the inner wall. In myocarditis it sits in the outer wall or the middle of the wall and spares the inner layer.">
@@ -100,29 +89,7 @@ In **fulminant** myocarditis the LV is often **normal size with thick, swollen w
 <p class="figcap">Late gadolinium (LGE) on a short-axis slice. Infarct burns from the <b>inside out</b>. Myocarditis <b>spares the inner layer</b>. <b>Septal</b> LGE has a worse prognosis than lateral.</p>
 </figure>
 
-### Step 3 — who needs a biopsy?
-
-Endomyocardial biopsy is **not** for everyone. Do it when the result can **change treatment**:
-
-- **Shock**, or need for inotropes or mechanical support
-- **Sustained VT/VF** or **high-grade AV block**, especially with low EF
-- HF that **gets worse or does not improve** on standard therapy
-- Suspected **giant cell** or **eosinophilic** myocarditis; some checkpoint inhibitor cases
-- MRI not possible and the diagnosis is still unclear
-
-Major complications are **<1%** in expert centers, but much higher in a fulminant patient on mechanical support. A **negative biopsy does not exclude** patchy disease.
-
-### It is not myocarditis, it is…
-
-| Mimic | Clue |
-|---|---|
-| **MI** (also **SCAD**, spasm, embolus) | Territorial ST changes, subendocardial LGE |
-| **Takotsubo** | Older woman, stress, apical ballooning, edema with little or no LGE |
-| **Pericarditis alone** | Positional pain, rub, **normal** troponin and EF → [Pericarditis](pericarditis.html) |
-| **Sarcoid** | AV block + VT, hilar nodes, patchy septal LGE → [Cardiomyopathies](cardiomyopathies.html) |
-| **Sepsis, PE, thyroid storm, cocaine** | Look at the whole patient |
-
-## 🚦 How sick is this patient?
+### How sick is this patient?
 
 <figure class="hbfig">
 <div class="spec">
@@ -133,71 +100,138 @@ Major complications are **<1%** in expert centers, but much higher in a fulminan
 <p class="figcap">Simplified from ESC 2025. About <b>3 of 4</b> unselected patients are low risk.</p>
 </figure>
 
-**ACC 2024 stages** work like heart failure stages:
+**ACC stages:** **A** at risk → **B** evidence of disease, no symptoms → **C** symptoms, stable → **D** unstable (pressors, inotropes, mechanical support, or a dangerous rhythm).
 
-| Stage | Meaning |
+### Mimics
+
+| Mimic | Clue | Why it matters |
+|---|---|---|
+| **MI** (also **SCAD**, spasm, embolus) | Territorial ST changes, subendocardial LGE | Needs reperfusion or antiplatelets, not rest |
+| **Takotsubo** | Older woman, stress, apical ballooning, edema with little or no LGE | Watch for LVOT obstruction — inotropes can make it worse |
+| **Pericarditis alone** | Positional pain, rub, **normal** troponin and EF | Lower risk, often home → [Pericarditis](pericarditis.html) |
+| **Cardiac sarcoid** | AV block + VT, hilar nodes, patchy septal LGE | Steroids and often an ICD → [Cardiomyopathies](cardiomyopathies.html) |
+| **Sepsis, PE, thyroid storm, cocaine** | Look at the whole patient | Treat the cause |
+
+## 🧪 Workup — and why
+
+| Test | What it changes |
 |---|---|
-| **A** | At risk only (gene variant, checkpoint inhibitor, past myocarditis) |
-| **B** | Evidence of myocarditis, **no symptoms** |
-| **C** | **Symptoms**, but stable |
-| **D** | **Unstable**: needs pressors, inotropes or mechanical support, or treatment for a dangerous rhythm |
+| **ECG, repeat daily** | ST changes, PVCs, low voltage. A **growing PR or QRS** → heart block is coming → monitored bed |
+| **hs-Troponin** | Confirms injury; follow the trend. **Can be normal.** The peak does not tell you the EF |
+| **TTE** (day 1) | **EF decides the treatment.** Effusion, RV function, LV thrombus |
+| **Coronary CT or angiography** | Excludes MI. CT if low risk; invasive if it looks like ACS or the patient is unstable |
+| **Cardiac MRI** | Confirms the diagnosis, shows the scar (risk). Best in the **first 1–2 weeks** |
+| **CBC with differential** | **Eosinophils** → eosinophilic type. Normal in up to 25% |
+| **CRP, BNP, BMP, Mg, LFTs, lactate** | Inflammation, congestion, low output |
+| **CK** | High → **myositis** overlap (checkpoint inhibitor) |
+| **HIV, hepatitis C, Lyme**; *T. cruzi*, ANA, TSH, drug screen by story | Treatable causes |
+| **Genetic counseling and testing** | ACC: offer it. Most useful with **family history, recurrence, VT or large LGE** |
+| Viral antibody panel | **Nothing** — do not send it (ESC 2025, class III) |
+
+:::pearl Small and thick = fresh and dangerous
+In **fulminant** myocarditis the LV is often **normal size with thick, swollen walls** and a very low EF. It had no time to dilate. A big, thin LV means the disease is **older**.
+:::
+
+### Endomyocardial biopsy — when?
+
+Not for everyone. Do it when the result can **change treatment**:
+
+| Indication | Looking for |
+|---|---|
+| **Shock**, inotropes or mechanical support | Giant cell, eosinophilic |
+| **Sustained VT/VF** or **high-grade AV block**, especially with low EF | Giant cell, sarcoid |
+| HF that **gets worse or does not improve** on standard therapy | Giant cell, chronic inflammation |
+| **Eosinophilia** or suspected drug reaction, with sick heart | Eosinophilic |
+| MRI not possible and diagnosis unclear; some checkpoint inhibitor cases | Any myocarditis |
+
+- **Unstable patient? Skip the MRI, go to biopsy.**
+- Major complications **<1%** in expert centers, but much higher in a fulminant patient on mechanical support.
+- A **negative biopsy does not exclude** patchy disease.
 
 ## 💊 Management
 
 :::flow
 Q: Shock, VT/VF, high-grade AV block or EF <40%?
-Y: **ICU + call an advanced HF center now.** Support first, biopsy early. Ask about steroids **today**.
+Y: **ICU + call an advanced HF center now.** Support first, biopsy early. Decide on steroids **today** — on a checkpoint inhibitor, give them **now**.
+N: Go on.
 Q: On a checkpoint inhibitor?
 Y: **Stop it.** IV methylprednisolone within **24 h**. Call cardiology and oncology.
+N: Go on.
 Q: EF <50% or clinical HF, but stable?
-Y: Admit. Start **HF therapy** step by step. **Avoid NSAIDs.** MRI. No improvement → biopsy.
-Q: EF normal with pericarditis-type pain?
-Y: **NSAID + PPI**, and **colchicine**. Telemetry, MRI, no exercise.
-N: Supportive care, rest, MRI, follow-up echo in **2–4 weeks**.
+Y: Admit to telemetry. Start **HF therapy** step by step. **No NSAIDs.** No improvement → biopsy.
+N: EF is normal → **usually** low risk. Telemetry, rest, MRI. Large LGE or NSVT → intermediate.
+Q: Pericarditis-type pain with normal EF?
+Y: **NSAID + PPI + colchicine.**
+N: No specific drug needed. **No steroids.** Echo in **2–4 weeks**.
+Q: Exercise + follow-up plan written?
 :::
 
 :::tabs
-=== Stable
+=== Stable, normal EF
+| Drug | Dose | Use | Avoid |
+|---|---|---|---|
+| **Ibuprofen** + PPI | 600–800 mg q8h × 1–2 weeks, then taper | Pericarditis-type pain | **HF, low EF, shock**, CKD |
+| **Colchicine** | **0.6 mg BID × 3 months**; **once daily** if <70 kg or severe kidney/liver disease | Myopericarditis, fewer recurrences | With P-gp/CYP3A4 inhibitors → 0.3–0.6 mg daily or another drug |
+| **Beta-blocker** | By HR and BP, **≥6 months** | ESC: consider, mostly if troponin ↑ (2a, weak evidence) | Shock, decompensated HF, AV block |
+
 - **Telemetry** until troponin is clearly falling and there is no arrhythmia.
-- **Pain with normal EF:** ibuprofen **600–800 mg q8h** + PPI for 1–2 weeks, then taper. **Colchicine 0.6 mg BID × 3 months** (**once daily** if <70 kg or severe kidney or liver disease).
-- **No NSAIDs** if there is HF, shock or a low EF.
-- **Beta-blocker:** ESC 2025 says consider it for **≥6 months** in acute myocarditis, especially with high troponin. Weak evidence. **Not** in shock, decompensated HF or AV block.
-- **Steroids: no** if the EF is normal. **Anakinra** also did not help (ARAMIS).
+- **Steroids: no.** ESC 2025 recommends against routine immunosuppression when LV function is normal (class III).
+- **Anakinra** did not help (ARAMIS).
 === Low EF / HF
-- Diuretics for congestion, then **ACEi/ARB/ARNI, beta-blocker, MRA, SGLT2i** as in [HFrEF](hfref.html).
+- **Diuretics** for congestion.
+- **ACEi/ARB/ARNI, beta-blocker, MRA, SGLT2i** — doses in [HFrEF](hfref.html).
 - Start the beta-blocker only when the patient is **warm and euvolemic**.
 - EF recovered? Continue HF drugs for **at least 6 months** after full recovery (ESC). HF can come back after stopping.
 - EF stays low on standard therapy → **biopsy**. Steroids **may** be considered (ESC 2b).
-=== Fulminant
-- **Norepinephrine ± inotrope**, early arterial line, early shock team. See [Cardiogenic shock](cardiogenic-shock.html).
+=== Fulminant / shock
+| Step | Action |
+|---|---|
+| **1. Call** | Shock team + advanced HF / transplant center. See [Cardiogenic shock](cardiogenic-shock.html) |
+| **2. Support** | Norepinephrine ± inotrope, arterial line, lactate trend |
+| **3. Devices early** | Impella, VA-ECMO. Both ventricles are often sick |
+| **4. Biopsy** | As soon as possible |
+| **5. Steroids** | Strong suspicion of an **immune** type → **methylprednisolone about 1 g IV now** (AHA 2020). It will **not hide** the biopsy result |
+| **6. No recovery** | Durable LVAD or transplant evaluation |
+
+- Viral or unclear type → decide on steroids with the HF team. ESC 2025: reasonable in fulminant, **non-infectious** disease (2a).
 - **Do not chase the heart rate.** Sinus tachycardia keeps the output up. Metoprolol or diltiazem can cause **arrest**.
-- **Temporary support early** (Impella, VA-ECMO). Both ventricles are often sick.
-- **Steroids:** strong suspicion of an **immune** type (giant cell, eosinophilic, checkpoint inhibitor) → start **pulse methylprednisolone now** (about **1 g IV**, AHA 2020). It will **not hide** the biopsy result. Viral or unclear type → decide with the HF team; ESC 2025 says reasonable in fulminant, **non-infectious** disease (2a).
-- **AV block → temporary pacing.** It often recovers, so wait before a permanent device.
-=== Arrhythmia
-- Correct **K and Mg** (usual ward targets: K ≥4, Mg ≥2). Unstable → cardiovert. Stable VT → **amiodarone**, call EP.
+=== Arrhythmia & block
+| Problem | Action |
+|---|---|
+| **Unstable VT/VF** | Shock, ACLS, ICU |
+| **Stable VT** | **Amiodarone** 150 mg IV over 10 min, then drip; call EP |
+| **High-grade AV block** | **Temporary pacing.** Often recovers → wait before a permanent device |
+| **ICD?** | Usually decide after **3–6 months**. **Wearable defibrillator** can be a bridge after sustained VT/VF |
+| **Giant cell or sarcoid** with VT or block | Discuss an ICD **early** |
+
+- Correct **K and Mg** (usual ward targets: K ≥4, Mg ≥2).
 - **No class IC drugs** (flecainide, propafenone) — not for structural heart disease or HF.
-- **ICD usually waits.** Many patients heal, so decide after **3–6 months**. A **wearable defibrillator** can be a bridge after sustained VT/VF.
-- **Do not wait** for **giant cell** or **sarcoid** — discuss an ICD early.
-:::
-
-:::dose
-Adult doses, for education. Check kidney function, drug interactions (colchicine with a P-gp or CYP3A4 inhibitor, such as clarithromycin or diltiazem → **0.3–0.6 mg daily** or choose another drug) and your local protocol. High-dose steroids: think of glucose, GI protection, PJP prophylaxis and hepatitis B.
-:::
-
-## 🧬 The four types that need steroids
-
+=== Steroids — which type?
 | Type | Think of it when | Treatment |
 |---|---|---|
 | **Giant cell** | Fast HF + **VT or AV block**, no improvement in 1–2 weeks. Some have thymoma or IBD | Steroids **+ cyclosporine ± azathioprine or MMF**. Steroids **alone do not work**. Early **transplant** evaluation |
-| **Eosinophilic** | Eosinophils ↑, asthma, rash, **new drug**, LV thrombus. Blood count is **normal in up to 25%** | **Stop the drug**, IV steroids. Look for parasites (*Strongyloides*) |
+| **Eosinophilic** | Eosinophils ↑, asthma, rash, **new drug**, LV thrombus | **Stop the drug**, IV steroids. Look for parasites (*Strongyloides*) first |
 | **Cardiac sarcoid** | AV block or VT, age <60, hilar nodes | Prednisone ± methotrexate; ICD often. **FDG-PET** |
-| **Checkpoint inhibitor** | First weeks to 3 months after start, worse with **two** drugs | Stop drug, **pulse steroids**; abatacept, MMF or ATG if no response in 24–48 h |
+| **Checkpoint inhibitor** | First weeks to 3 months, worse with **two** drugs | Stop drug, **pulse steroids**. No response in 24–48 h → abatacept, MMF or ATG |
 
-**Usual pulse dose (ESC 2025):** methylprednisolone **7–14 mg/kg/day IV × 3 days** (about 500–1000 mg) → prednisone **1 mg/kg/day** → slow taper. For **non-severe checkpoint inhibitor** cases: **500–1000 mg/day × 3 days**, then taper.
+| Regimen (ESC 2025) | Dose |
+|---|---|
+| **Severe, any immune type** | Methylprednisolone **7–14 mg/kg/day IV × 3 days** → prednisone **1 mg/kg/day** → slow taper |
+| **Non-severe checkpoint inhibitor** | Methylprednisolone **500–1000 mg/day IV × 3 days** → prednisone taper |
+| **Non-severe, virus-negative lymphocytic** | Prednisone **1 mg/kg/day**, specialist decision |
+:::
+
+:::dose
+Adult doses, for education. Check kidney and liver function, drug interactions and your local protocol. High-dose steroids: think of glucose, GI protection, PJP prophylaxis and hepatitis B. Cyclosporine, MMF, ATG and abatacept are specialist drugs.
+:::
 
 :::warn Checkpoint inhibitor = the "triple M"
 **M**yocarditis + **m**yositis + **m**yasthenia. Check **CK**, eyelids, neck strength, **NIF and vital capacity**. A **normal EF does not make it safe**. **Infliximab** >5 mg/kg is **contraindicated** in moderate–severe HF, so other second-line drugs come first. More in [Cardio-oncology](cardio-oncology.html).
+:::
+
+:::new Trials to watch
+- **MYTHS** (methylprednisolone 1 g × 3 days in acute myocarditis with HF and EF <41%) is **still running**. Planned primary completion is 2028.
+- **ATRIUM** (abatacept for checkpoint inhibitor myocarditis): no published results as of December 2026.
 :::
 
 ## 🏃 When can I go back to the gym?
@@ -254,11 +288,6 @@ Exercise on an inflamed heart can cause **VT and sudden death**. This is the que
 | Born in rural Bolivia, RBBB + LAFB, apical aneurysm | **Chagas** |
 | Athlete, recovered, wants to play at 4 weeks | **No** — 3–6 months, then imaging, Holter, exercise test |
 | Stable myocarditis, EF 60%: give prednisone? | **No** |
-
-## 🆕 Still unknown
-
-- **MYTHS** (methylprednisolone 1 g × 3 days in acute myocarditis with HF and EF <41%) is **still running**; no results yet. Planned primary completion is 2028.
-- **ATRIUM** (abatacept for checkpoint inhibitor myocarditis): no published results as of December 2026.
 
 ## 📚 References
 
