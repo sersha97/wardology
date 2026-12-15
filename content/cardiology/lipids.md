@@ -43,8 +43,8 @@ Any coronary calcium supports an LDL goal **<100 mg/dL**, lower with more calciu
 
 - **High intensity**: atorvastatin 40–80 mg or rosuvastatin 20–40 mg (≥50% LDL reduction).
 - **Muscle symptoms**: most are not caused by the statin (nocebo). Check **CK and TSH** (hypothyroidism predisposes); stop, let symptoms resolve, then rechallenge with a different statin, a lower dose or alternate-day dosing. True intolerance → ezetimibe, **bempedoic acid** (CLEAR Outcomes: fewer cardiovascular events), PCSK9 antibody.
-- **Triglycerides ≥1,000 mg/dL** (≥500 by older cutoffs) → prevent pancreatitis: very-low-fat diet, stop alcohol, control diabetes, **fenofibrate**.
-- **Triglycerides 150–499 on a statin with ASCVD (or diabetes + risk factors)** → **icosapent ethyl** (REDUCE-IT). Over-the-counter fish oil and mixed omega-3 products do not reduce events.
+- **Triglycerides ≥500 mg/dL** (especially **≥1,000**) → prevent pancreatitis: low-fat diet (very low fat if ≥1,000), stop alcohol, control diabetes, **fenofibrate** or prescription omega-3. See [Hypertriglyceridemia](hypertriglyceridemia.html).
+- **Triglycerides 150–499 on a statin with ASCVD (or diabetes + risk factors)** → get LDL to goal first; then **icosapent ethyl** may be reasonable at age ≥50 with LDL <100 (REDUCE-IT; class **2b** in 2026). Over-the-counter fish oil and mixed omega-3 products do not reduce events.
 
 ## 🎓 Board corner
 

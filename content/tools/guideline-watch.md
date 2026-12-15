@@ -8,6 +8,8 @@ summary: What changed recently, and which pages it touched. Reviewed every quart
 
 | Date | Guideline | What changed | Pages |
 |---|---|---|---|
+| Jun 2026 | **FDA — olezarsen (Tryngolza)** | Label widened from FCS to all adults with TG ≥500 mg/dL, to lower TG and pancreatitis risk (CORE/CORE2) | Hypertriglyceridemia |
+| Mar 2026 | **ACC/AHA dyslipidemia** | TG <500: LDL and non-HDL first; TG ≥500: prevent pancreatitis; olezarsen class 1 for FCS; icosapent ethyl 2b | Hypertriglyceridemia, Lipids & statins |
 | Sep 2026 | **IDSA/ESCMID S. aureus bacteremia (Part 1)** | "Complicated vs uncomplicated" replaced by risk stratification; FUBC at 48 h; TTE for all adults; TEE triggers; 14 days from clearance if no deep focus | S. aureus bacteremia |
 | Jun 2026 | **SNAP trial (NEJM, Lancet)** | Cefazolin non-inferior to flucloxacillin for MSSA bacteremia with less AKI; penicillin for penicillin-susceptible S. aureus | S. aureus bacteremia |
 | Jul 2025 | **Endocrine Society primary aldosteronism** | Suggests screening **all** adults with hypertension (aldosterone + renin); MRA first-line medical therapy | Hypokalemia & Mg |
